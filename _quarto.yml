@@ -23,7 +23,7 @@ format:
     other-links:
       - text: "PDF version"
         icon: filetype-pdf
-        href: "pdf/IB-2609.pdf"
+        href: "pdf/IB-2612.pdf"
       - text: "HTML ISBA Bulletin Archive"
         href: "html_arch/list_of_bulletins.html"  
         icon: filetype-html
