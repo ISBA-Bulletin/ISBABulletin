@@ -11,11 +11,15 @@ margin:10px 20px;border-radius: 10px;max-width: 100%;"}
 <br>
 
 :::{.justify}
-Hello ISBA members, and welcome to the third issue of the ISBA Bulletin for 2026!
+Hello Bayesian community,
 
-As usual, I will keep this very brief: there is plenty of news and information waiting for you in this issue. Be sure not to miss the latest updates from ISBA officers, and join us in celebrating this year’s award winners and newly elected ISBA Fellows.
-Also, take a close look at the report from the BayesAI section, the reports from some of the wonderful events that took place this summer, and the many exciting events coming up in the next few months.
+Welcome to the December issue of the ISBA Bulletin!
 
-As always, many thanks to everyone who contributed to this issue.
+As usual, we have a wide variety of content to keep you up to date with the latest activities of our society. Don't miss the message from the Program Council and the latest developments at our flagship journal, reported by the *Bayesian Analysis* Editor. In the J-ISBA section, you'll find updates on upcoming events, incoming board members, and this year's Blackwell–Rosenbluth Award winners. Congratulations to all! Finally, *News from the World* features reports from two successful workshops held recently, two thought-provoking opinion pieces on AI, and announcements of upcoming events.
+
+On a more personal note, this issue marks the end of my seven-year journey with the Bulletin, which began at the end of 2019 as Associate Editor for the *News from the World* section, as well as the conclusion of my three-year term as Editor. I'd like to thank all the Associate Editors who have devoted their time and energy to this project, and everyone who has contributed an article over the years. It has been an honor (and, often, quite fun!) to work with all of you and contribute to our society.
+
+So, for the last time, let me wish you a pleasant read and thank all the contributors who made this issue possible.
+
 ISBA community, enjoy!
 :::

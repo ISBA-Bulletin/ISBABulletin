@@ -12,19 +12,68 @@ margin:10px 20px;border-radius: 10px;max-width: 100%;"}
 
 
 :::{.justify}
-## BAYSM 2027: dates announced!
+Many exciting updates ahead from our junior section!
 
-We are pleased to confirm that the next edition of the j-ISBA conference BAYSM will be held on April 12–16, 2027. The conference will take place entirely online, with an extremely low registration fee for j-ISBA members, ensuring accessibility for early career researchers from all over the world. Abstract submissions will open in October: stay tuned for news.
+### Blackwell-Rosenbluth award {.unnumbered}
 
-## Organized sessions at conferences
+We are thrilled to announce the winners of this year’s Blackwell-Rosenbluth Award by ISBA
+and j-ISBA, recognizing outstanding contributions by early-career researchers based on their overall
+contribution to the field and the community.
 
-We are organizing sessions at various conferences happening this fall, winter and spring:
+UTC- time-zone winners:
 
-- [International Day of Women in Statistics and Data Science (IDWSDS) 2026](https://www.idwsds.org), held online on October 6, 2026. The speakers will be Federica Zoe Ricci (Swarthmore College), Louise Alamichel (Université Clermont Auvergne), Martina Contisciani (Goethe University Frankfurt), and Jie Jian (University of Chicago).
+- Diana Cai, Cornell University
+- Wei Jin, Boston University
+- Anya Katsevich, Duke University
 
-- "*New developments in Bayesian statistics: a j-ISBA sponsored session*" at the [International Indian Statistical Association (IISA) 2026](https://www.intindstat.org/conference2026/index), December 26-30, Varanasi. The speakers will be Vaidehi Dixit (University of Nottingham), Arka Banerjee (Indian Institute of Science Bangalore), and Miheer Dewaskar (University of New Mexico). Chair: Beniamino Hadj-Amar (University of South Carolina).
+Honorable mention: Kenichi Shimizu, University of Alberta.
 
-- "*Contributions from junior Bayesians: a j-ISBA session*" at the [LACSC-TIES-EnviBayes-EnvrASA 2026](https://www.amestad.mx/lacsc-ties-envibayes-envrasa-2026), December 7-11, in Mexico City. The speakers will be Carlos Carrillo-Gallegos (Columbia University), Marco Gallegos (University of Toronto), and Dafne Zorzetto (Georgia State University).
+UTC+ time-zone winners:
 
-- "*Advances in Bayesian Nonparametric and Latent Variable Modeling: Recent Contributions from j-ISBA Members*" at the [VIII Latin American Meeting on Bayesian Statistics (COBAL) and XVIII Brazilian Meeting of Bayesian Statistics (EBEB)](https://cobalebeb2027.softaliza.com.br/), to be held in Búzios, Rio de Janeiro, from March 1 to 5, 2027. The session will feature three talks on flexible Bayesian methods for complex data, presented by j-ISBA members from different parts of the world: Santiago Marin (Australian National University), Maria Fernanda Pintado (CUNEF Madrid), and Ingrid Johana Guevara Romero (Pontificia Universidad Católica de Chile).
+- Cecilia Balocchi, University of Edinburgh
+- Mario Beraha, University of Milano-Bicocca
+- Jeremias Knoblauch, University College London
+
+Honorable mention: Sirio Legramanti, University of Bergamo.
+
+We express our heartfelt gratitude to the two scientific committees of the award for their diligent
+work. New nominations for the Blackwell-Rosenbluth Award will open in early 2027, and we encourage you to consider nominating deserving early-career researchers. All information can be found
+at [this link](https://j-isba.github.io/blackwell-rosenbluth.html).
+
+### BAYSM 2027, April 12-16, Online: Abstract Submission Open {.unnumbered}
+
+We are excited to welcome submissions for the BAYSM 2027 Online, taking place April 12-16, 2027.
+The deadline for abstract submissions is January 9, 2027.
+
+We invite contributions on a wide range of topics related to Bayesian theory, methods, and applications. Please submit an extended abstract (700–1,000 words) in PDF format. Adherence to the
+specified length is essential for full consideration.
+
+To submit your extended abstract visit the [BAYSM 2027 website](https://j-isba.github.io/baysm2027/).
+Registration will open in the new year. We look forward to your contributions and participation!
+
+### Incoming Board Members {.unnumbered}
+
+We are delighted to welcome our new j-ISBA Board members.
+
+**María Fernanda Pintado** (Chair-Elect).\
+María Fernanda is an Assistant Professor on Tenure Track in the Department of Quantitative Methods at CUNEF Universidad. She holds a PhD in Mathematics from Queen Mary University of London (2025). She actively contributes to scientific outreach and EDI initiatives. Her research focuses on Bayesian methodologies and reduced-rank regression.
+
+**Francesco Pozza** (Treasurer).\
+Francesco is an Assistant Professor in the School of Mathematics and Statistics at University College Dublin. Previously, he was a postdoctoral researcher at the Bocconi Institute for Data Science and Analytics (BIDSA), where he worked with Giacomo Zanella. He obtained his PhD in Statistical Sciences at the University of Padova, advised by Bruno Scarpa, Daniele Durante and Botond Szabo. His research focuses on Bayesian computations, asymptotics, and bias reduction methods.
+
+### Travel awards for sponsored sessions {.unnumbered}
+
+The board has decided to sponsor travel awards for sessions organized by j-ISBA at several international conferences. The awards will be given when the board believes that a conference does not sufficiently support early career researchers, as allowed by our budget. We hope that this decision will make conference participation more accessible!
+
+### Some numbers {.unnumbered}
+
+As the year comes to a close, we reflect on some numbers of 2026 and look towards 2027.
+
+- **2 keynotes, 6 Blackwell-Rosenbluth, 12 talks with discussion, 55 posters, 101 participants**: these are the numbers of BAYSM 2026, which was held in person in Chiba, Japan, this summer. Thanks for participating, and consider registering to BAYSM 2027.
+
+- **3 organized sessions** in conferences worldwide, and more to come. You can stay up to date by looking at our [event page](https://j-isba.github.io/events.html).
+
+- **6 Blackwell-Rosenbluth awards, 1 best talk, 4 best posters** are the numbers of the awards given by j-ISBA this past year.
+
+- **301 members**: this number highlights the incredible community that junior members create, as the largest subsection of ISBA. To stay connected and register to BAYSM with a discounted fee, remember to renew your membership. Thanks for being part of us!
 :::

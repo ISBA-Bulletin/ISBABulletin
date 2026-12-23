@@ -3,10 +3,6 @@
 
 ---
 
-{{< include  contributions/_statement.qmd >}}
-
----
-
 {{< include contributions/_editor.qmd >}}
 
 ---
@@ -23,15 +19,7 @@
 
 ---
 
-{{< include  contributions/_fellows.qmd >}}
-
----
-
 {{< include  contributions/_jISBA.qmd >}}
-
----
-
-{{< include  contributions/_BayesAI.qmd >}}
 
 ---
 

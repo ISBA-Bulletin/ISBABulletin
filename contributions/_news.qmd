@@ -10,71 +10,105 @@ margin:10px 20px;border-radius: 10px;max-width: 100%;"}
 :::
 
 :::{.justify}
-## Reports from events and conferences
+# Reports from events and conferences {.unnumbered}
 
-:::{.center}
-**European Seminar on Bayesian Econometrics (ESOBE) 2026 \@Luiss, Roma**  
-
-*by the ESOBE Board*  
+::: {.center}
+**BayesAI Workshop 2026 @ University of Edinburgh**\
+*by Sara Wade, on behalf of the Organizing Committee: Esmeralda Whitammer, Sara Wade, and Vincent Fortuin, with early support from Konstantina Palla and Theodore Papamarkou*
 :::
 
-![Participants at ESOBE 2026 during a session.](figures/esobe.jpeg){width=45%}
+![](figures/bayesai.png){width=100%}
 
+The [BayesAI Workshop 2026](https://workshops.inf.ed.ac.uk/ml/bayesai/) was held at the University of Edinburgh on 26–30 October. It marked the first official meeting of the new [BayesAI section of ISBA](https://bayesai-isba.github.io/), fostering collaboration between Bayesian statistics, machine learning, and AI communities.
 
-The 16th European Seminar on Bayesian Econometrics (ESOBE) was held at Luiss University in Rome, on 27-28 August ([website](https://esobe2026.github.io/)). Over two days, the program combined keynote lectures by M. Conceptión Ausín (Carlos III, Madrid), Radu Craiu (Toronto) and Petros Dellaportas (UCL and Athens), oral contributed sessions, dedicated sessions for PhD candidates and early-career researchers, and two lunchtime poster sessions. Topics ranged from Bayesian computation and time-series modelling to forecasting, finance, causal inference and machine learning. The breadth of contributions and sustained engagement across formats confirmed the vitality of the ESOBE community.
+Over five days, the program featured invited talks by leading researchers, guided discussions, lightning talks, and a poster session. Topics explored included Bayesian deep learning, uncertainty quantification, generalized Bayesian inference, probabilistic reasoning at scale, dynamical systems in ML, trustworthy AI, and more, reflecting the workshop’s focus on bridging Bayesian theory with modern AI challenges and applications. Guided discussion sparked lively debate on the utility of Bayesian inference in deep learning; benchmarking, monitoring, and testing of probabilistic models; LLMs and foundation models; and adapting Bayesian teaching and research in the age of AI.
 
-The 50+ participants were diverse in origin and expertise, representing 14 countries across Europe, North America (Canada and the United States), and Asia (China and Japan), and including academic scholars as well as researchers from US and European central banks. More than half were PhD candidates or early-career researchers, whose participation was supported in part by travel grants from ISBA and its EFaB section. The dedicated sessions and poster slots gave early-career researchers substantial visibility and opportunities for direct exchange with established academics and practitioners. More broadly, the lunches and conference dinner at Villa Ada encouraged informal interaction among participants, helping to strengthen professional networks and the wider ESOBE community.
+The 113 participants represented 14 countries (including the UK, Germany, USA, and beyond) and braved two storms and high winds to make it to the Scottish capital! Financial support for early-career researchers and carers was generously provided by industry and academic partners (University of Edinburgh, ML Systems CDT, UKRI Hub on Probabilistic AI, Heilbronn Institute, ISBA, DeepMind, Huawei).
 
-We would like to thank all participants for their contributions and for making the conference such an engaging event. The ESOBE Board warmly thanks Matteo Iacopini, Alessia Caponera, Marta Catalano and Marco Perone Pacifico for organizing a perfect event. We look forward to meeting again at the next ESOBE 2027 conference in Rotterdam.
+Social events—such as the opening reception, conference dinner at Playfair Library, excursions to the historic city centre and (windy top of) Arthur’s Seat, and a traditional Scottish ceilidh—fostered collaborations and networking. At the ISBA BayesAI section meeting, we proudly announced the section’s rapid growth, with over 93 members in its first year! Looking ahead, plans include the BayesAI Workshop in Athens in 2028, alongside endorsements for other key events, including the [Workshop on Uncertainty in Machine Learning](https://sites.google.com/view/wuml2027/home) and [STAI-X](https://statsupai.org/STAIX2027/index.html). Check out the BayesAI section [website](https://bayesai-isba.github.io/), become a member, and sign up to the Google group to stay up to date with the latest news and events.
+We extend our heartfelt thanks to all attendees for making the workshop such a vibrant and productive gathering!
 
-:::{.center}
-**Bayesian Nonparametric Networking Workshop 2026 \@University of Seoul, Seoul**  
-
-*by Joungyoun Kim*  
+::: {.center}
+**3rd Bayesian Methods for the Social Sciences Workshop**\
+*by Michael Fop*
 :::
 
-![Participants at the end of the 4th BNP Networking Workshop at the University of Seoul.](figures/4thBNP_NetworkingWorkshop_Seoul.jpg){width=50%}
+::: {.center}
+![](figures/Bmss_smaller.png){width=50%}
+:::
 
+The third Bayesian Methods for the Social Sciences workshop (BMSS-III) took place at University College Dublin on 9-11 December 2026. Following previous BMSS workshops in Paris in 2022 and Amsterdam in 2024, the workshop came to Ireland, hosted by the UCD School of Mathematics and Statistics, sponsored by the Institute of Mathematics for Planet Earth and endorsed by ISBA. It was also the first edition since the creation of ISBA's Bayesian Social Sciences Section, which grew out of the two earlier workshops and was approved in 2025.
+More than 80 participants joined us from Ireland, the UK, the Netherlands, France, Germany, Italy, Spain, the United States, and Canada. As in previous editions, the first day was set aside for three introductory tutorials on Bayesian methods for political science, pairwise and ranked data, and Bayesian model selection.
 
-The 4th BNP Networking Workshop was held at the University of Seoul, Korea, from July 6 to 10, 2026, bringing together around 120 researchers and students from the Bayesian nonparametrics community. It was a wonderful week filled with interesting talks, lively discussions, and plenty of opportunities to meet old friends and make new ones. The workshop opened with a welcome reception and poster session, creating a relaxed and lively atmosphere for participants to exchange ideas from the very beginning. We were also very pleased to support the participation of early-career researchers, including students and postdoctoral researchers, through travel grants, helping them take part in the workshop and connect with the broader BNP community.
+Thursday and Friday brought 21 invited talks in seven sessions, spanning new methodology and applications. Topics included demography, statistical network analysis, latent variable modeling, clustering, Bayesian nonparametrics, regularization and model selection, record linkage, and official statistics. The session on latent space network models was also endorsed by the Statistical Network Science Committee of the Bernoulli Society.
 
-The week also offered several opportunities to experience Seoul beyond the conference room. During the mid-week excursion, participants visited Changdeokgung Palace, Jogyesa Temple, Insadong, and Namsan, enjoying a mix of Korean history, culture, and city views. The conference banquet was another highlight, featuring a traditional Korean samulnori performance that brought plenty of energy and excitement to the evening. We were delighted to host such a warm and engaged community at the University of Seoul and are very grateful to all the speakers, participants, organizers, volunteers, and sponsors who made the meeting possible. We hope everyone left Seoul with good memories, new ideas, and new connections—and we look forward to meeting again at the next BNP Networking Workshop!
+The poster session on Thursday afternoon featured more than 30 presentations from researchers at all career stages, from PhD students and postdoctoral researchers to faculty. This session gave early-career participants, in particular, a chance to discuss their work. The conversations carried on over the workshop dinner that evening.
 
-## Upcoming Meetings, Conferences, and Workshops
+We warmly thank all the speakers, poster presenters, and participants who made the trip to Dublin in December and made the workshop such a success and a pleasure to host. We hope to see many of you again at the next edition!
 
-### ISBA sponsored or endorsed events
+# Q&A: what do you ~~believe~~ think? {.unnumbered}
 
-- [Mini-symposium on Bayesian Structural Learning](https://symposium-2026.mathsee.kit.edu/101.php), 28-30 September 2026, Karlsruhe Institute of Technology, Karlsruhe, Germany.
+**What changes in the publication ecosystem would you like to see happening, in particular because of AI?**
 
-- [The Bayesian Biostatistics Meeting (BAYES) 2026](https://www.bayes-pharma.org/), 21-23 October 2026, Leiden, The Netherlands. This meeting is an annual gathering of biostatisticians interested in using Bayesian methods in life science and public health settings.
+Nicolas Bianco (Karlsruhe Institute of Technology)
 
-- [Rethinking the Role of Bayesianism in the Age of Modern AI Workshop](https://workshops.inf.ed.ac.uk/ml/bayesai/), 26-30 October 2026, Edinburgh, UK. This workshop will serve as the inaugural meeting of the ISBA section on Bayesian AI. The gathering will bring together researchers exploring the frontiers of Bayesian machine learning and deep learning in a collaborative atmosphere.
+*Journals are trying to take precautions against the misuse of AI. TMLR, for example, invited the authors of 10 papers about to be desk-rejected to explain their work on a call: the results were worrying ([medium article](https://medium.com/@TmlrOrg/asking-authors-about-their-own-papers-3d2e04e5dee0)). Of course, this was an isolated experiment, and it would be difficult to implement systematically, but it still gives a good starting point for discussion and something to reflect on.*
 
-- [International Conference on Statistics, Data Science, and Computing for the Environment and Climate Change (LACSC-TIES-EnviBayes-EnvrASA) 2026](https://isi-web.org/event-detail/664), 7-11 December 2026, Mexico City, Mexico.
+*The review process is also suffering from AI misuse. The volume of submissions puts heavy pressure on reviewers, who may in turn rely on AI. Open-identity reviews would discourage reviewers from submitting AI-generated reports without checking them carefully, but would naming referees risk undermining objectivity?*
 
-- [Bayesian Methods for the Social Sciences 3](https://bayesforshs3.sciencesconf.org/?lang=en), 9-11 December, University College Dublin, Ireland. This 3-day workshop will consist of one day of introductory tutorial sessions, followed by 2 days of talks and posters. The call for posters is open until October 16.
+*Another issue I care about is how little space the publication ecosystem gives to negative results. More openness would encourage researchers to follow the scientific method more closely (research question → hypothesis → design → methods → results) rather than shaping the analysis to fit the results or doing HARKing (hypothesizing after the results are known). Registered Reports are a good example: the study design is peer-reviewed first and, if it is accepted, the journal commits to publishing the paper whatever the outcome. This practice still seems largely absent from statistics and computer science. The question is whether, and how, we can adapt it to our field, and whether it would help reduce publication pressure and promote fairer, more ethical publishing.*
 
-- [International Statistical Ecology Conference (ISEC 2027)](https://statisticalecology.org/#Workshops), 8-15 January 2027, Mérida, Yucatán, México. This is the main international gathering of statistical ecologists and an inclusive interdisciplinary conference at the interface between statistics and ecology. This event is composed of 2-day workshops (8-9 January) followed by the main conference (10-15 January).
+María Fernanda Pintado Serrano (CUNEF Universidad)
 
-- [VIII Latin America Congress on Bayesian Statistics and 18th Brazilian Meeting of Bayesian Statistics](https://cobalebeb2027.softaliza.com.br/), 1-5 March 2027, Armação de Búzios, Rio de Janeiro, Brazil.
+*AI has made some of the more demanding and time-consuming aspects of research more accessible, accelerating the growth in manuscript submissions and raising concerns about whether careful peer review can keep pace. If reviewers increasingly turn to AI to manage their workload, we risk creating a feedback loop in which AI helps produce manuscripts and then evaluates them without sufficient human scrutiny. This also raises the issue of confidentiality and the inadvertent disclosure of unpublished work.*
 
-- [Bayesian Structural Learning (BAYST) Workshop](https://sites.google.com/view/bayst2027), 1-3 March 2027, Karlsruhe, Germany. This workshop aims to bridge recent advances in Bayesian structural learning with applied sciences, fostering scientific discussion and collaboration between theoretical and applied researchers. Deadline for abstract submission: 30 September.
+*Although journals have established guidelines on the use of AI on both ends, a shared set of institutional and ethical norms across disciplines has yet to emerge. I would like to see the community build them together, for example, by agreeing on standardised requirements for AI disclosure, implementing secure journal-provided tools for reviewers, rewarding referee activity, and valuing the significance of ideas over the number of publications in hiring and funding decisions. In the meantime, we should be honest about how we use these tools and hold ourselves accountable for the work that bears our names. Peer review should remain a thoughtful exchange between researchers, with AI helping us optimise time without compromising the quality of contributions.*
 
-- [Bayesian Inference for Stochastic Processes 15](https://www.scss.tcd.ie/mimi.zhang/BISP2027/home.html), 31 May - 2 June 2027, Westport, County Mayo, Ireland.
+Dootika Vats (Indian Institute of Technology Kanpur)
 
-- [Games and Decisions in Reliability and Risk 9](https://www.scss.tcd.ie/mimi.zhang/GDRR2027/home.html), 3-4 June 2027, Westport, County Mayo, Ireland.
+*AI offers exciting opportunities for scientific research, and in many ways is deemed an equalizer. As a researcher living in a developing country, I fear the opposite: that it may widen the gap between developed and developing nations. In much of the world, advanced AI models are unaffordable, especially given local purchasing power and limited research funding. Indigenous alternatives are not yet comparable in their capabilities and disparities in literacy, digital infrastructure, and technological awareness further limit equitable access to these tools. Researchers working with mediocre models and limited computational resources may find it increasingly difficult to compete, while the developed nations continue to propose and then solve major open problems!*
 
-- [EnviBayes–INLA Workshop 2027](https://envibayesinla.github.io/workshop2027/), 21-24 June 2027, Glasgow, Scotland, United Kingdom.
+*In the end, this eventually puts a burden on global scientific publishing, which is already starting to crumble due to large volumes and long review times. The recent trend of journals introducing submission and publication fees is a worrying sign and is already making inequalities worse. For instance, I cannot possibly afford to publish in [Statistics and Computing]{style="font-style: normal"} now, a journal extremely well suited for my field, and I am at one of the premier institutes in India. Instead, I would favor journals developing their own customized AI tools freely available to both authors and reviewers. Authors could use these tools to assess the suitability and readiness of their manuscripts before submission, while reviewers could converse with the tools to identify gaps and challenges. Without meaningfully integrating AI into the screening and review process, I am not sure that the current model of academic publishing can withstand the age of AI!*
 
-- [International Conference on Bayesian Nonparametrics – BNP15 (2027)](https://bnp15.github.io/), 28 June - 02 July 2027, Bergamo, Lombardia, Italy.
+# Upcoming Meetings, Conferences, and Workshops {.unnumbered}
 
-### Other events
+## ISBA sponsored or endorsed events {.unnumbered}
 
-- [5th International Day of Women in Statistics and Data Science](https://www.idwsds.org/), 6 October 2026, online. The Caucus for Women in Statistics and Data Science (CWS), the Portuguese Statistical Society (SPE), and the American Statistical Association (ASA) organise this fully online conference since 2022 to celebrate the day for Women in Statistics and Data Science (11 October).
+- [International Statistical Ecology Conference (ISEC 2027)](https://statisticalecology.org/#Workshops), 8 - 15 January 2027, Mérida, Yucatán, México.
 
-- [Frontiers in Statistical Machine Learning (FSML) 2026](https://fsml-ims-workshop.org/), 14 December 2026, Split, Croatia. This workshop aims to spotlight emerging and impactful topics in statistical machine learning that are rapidly evolving but have yet to receive significant attention in leading IMS and ASA publications. It hosts an open call for short paper submissions (deadline 19 October).
+- [VIII Latin America Congress on Bayesian Statistics and 18th Brazilian Meeting of Bayesian Statistics](https://cobalebeb2027.softaliza.com.br/), 1 - 5 March 2027, Armação de Búzios, Rio de Janeiro, Brazil.
 
-- [IMS International Conference on Statistics and Data Science (ICSDS) 2026](https://sites.google.com/view/ims-icsds2026/home), 15-18 December 2026, Split, Croatia.
+- [Bayesian Structural Learning (BAYST) Workshop](https://sites.google.com/view/bayst2027), 1 - 3 March 2027, Karlsruhe, Germany.
 
-- [International Indian Statistical Association (IISA) 2026 conference](https://www.intindstat.org/conference2026/index), 26-30 December 2026, Varanasi, India.
+- [BayesComp 2027](https://bayescomp2027.org/), 18 - 20 May 2027, Texas A&M, USA. BayesComp is the flagship biennial meeting of ISBA's Bayesian Computation Section. The series brings researchers and practitioners together around computational methods for inference and decision making. Poster submission deadline: 3 January 2027.
+
+- [BayesComp 2027 Mirror](https://sites.google.com/view/bayescomp27mirror/home), 17 - 21 May 2027, Aussois, France.
+
+- [15th Workshop on Bayesian Inference in Stochastic Processes](https://www.scss.tcd.ie/mimi.zhang/BISP2027/home.html), 31 May-2 June, 2027, Trinity College Dublin, Ireland. This meeting's aim is to discuss and explore directions of development of Bayesian Inference in Stochastic Processes and in the use of Stochastic Processes for Bayesian Inference. Theoretical and applied contributions are both welcome. Abstract submission deadline: 12 February 2027.
+
+- [9th Symposium on Games and Decisions in Reliability and Risk](https://www.scss.tcd.ie/mimi.zhang/GDRR2027/home.html), 3-4 June 2027, Trinity College Dublin, Ireland. This symposium aims to present recent advances in the application of game theory and decision theory to reliability and risk analysis, and brings together researchers from economics, engineering, finance, mathematics, medical sciences, probability, and statistics. Abstract submission deadline: 12 February 2027.
+
+- [EnviBayes-INLA Workshop](https://envibayesinla.github.io/workshop2027/), 22 - 24 June 2027, Glasgow, UK. This is the first joint meeting between the EnviBayes and INLA workshop series, bringing together researchers developing Bayesian methods for environmental, ecological, spatial and spatio-temporal statistics. Abstract submission deadline: 31 January 2027.
+
+- [Bayesian Nonparametric Conference (BNP15)](https://bnp15.github.io/), 28 June - 2 July 2027, Bergamo, Italy. This conference is a biennial international meeting bringing together leading experts and talented young researchers working on applications and theory of nonparametric Bayesian statistics. The call for contributed talks is open.
+
+- [Alpine BNP](https://alpine-bnp.github.io/), 3-5 July 2027, Ostello Antonio Curò, Orobie Alps, Province of Bergamo, Italy. Alpine BNP is a small scientific meeting devoted to Bayesian nonparametrics and related areas, held immediately after BNP15. Deadline for poster submissions: 31 January 2027.
+
+- [The 36th European Meeting of Statisticians (EMS 2027)](https://www.ems27.uk), 23 - 27 August 2027, Coventry, UK.
+
+- [The 16th Workshop on High-Dimensional Data Analysis (HDDA-XVI)](https://hdda16.stat.unipd.it/), 31 August - 3 September 2027, Padova, Italy. Abstract submission deadline: 30 May 2027.
+
+## Other events {.unnumbered}
+
+- [Workshop on Uncertainty in Machine Learning](https://sites.google.com/view/wuml2027/home), 2 - 4 February 2027, Manchester, UK. Registration deadline: 2 January 2027.
+
+- [12th Workshop on Biostatistics and Bioinformatics](https://math.gsu.edu/yichuan/2027Workshop/), 7 - 9 May 2027, Georgia State University, USA.
+
+- [Extreme Value Analysis 2027](https://hecsciencesdecision.github.io/eva2027/), 5 - 9 July 2027, HEC Montreal, Canada.
+
+- [StatML-Bocconi Summer School in Statistics and Probability](https://statml.io/our-events/summer-school/), 12 - 16 July 2027, Canterbury, UK.
+
+- [66th ISI World Statistics Congress](https://www.isi-next.org/conferences/isi-wsc2027/), 11 - 15 July 2027, Lusaka, Zambia.
+
+- [Joint Statistical Meetings 2027](https://ww2.amstat.org/meetings/jsm/2027/), 8 - 12 August 2027, Chicago, USA.
 :::
