@@ -1,0 +1,327 @@
+:::{.section_bulletin}
+# ISBA ELECTION RESULTS 2026 {#sec-cand}
+[Xinyi Xu](mailto:xinyi@stat.osu.edu){style="color:white; text-align: center;"}
+:::
+
+::: {.column-margin}
+![](images/xinyi.jpg){style="float:center;vertical-align:middle;
+margin:10px 20px;border-radius: 10px;max-width: 100%;"}
+:::
+
+<br>
+
+## ISBA General Elections
+
+<table style="width:100%; border-collapse: collapse;">
+  <tr style="background-color:#f2f2f2;">
+    <th style="width:20%">Role</th>
+    <th style="width:40%">Name</th>
+    <th style="width:40%">Affiliation</th>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>President Elect</b></td>
+    <td>&nbsp;&nbsp;Hedibert Freitas Lopes</td>
+    <td>Insper Institute of Education and Research</td>
+  </tr>
+
+  <tr>
+    <td rowspan="4"><b>ISBA Board of Directors</b></td>
+    <td>&nbsp;&nbsp;Andrés Felipe Barrientos</td>
+    <td>Florida State University</td>
+  </tr>
+  <tr style="background-color:#f9f9f9;">
+    <td>&nbsp;&nbsp;Marta Catalano</td>
+    <td>Luiss University</td>
+  </tr>
+  <tr>
+    <td>&nbsp;&nbsp;Francisco Javier Rubio</td>
+    <td>University College London</td>
+  </tr>
+  <tr style="background-color:#f9f9f9; border-bottom:2px solid #000;">
+    <td>&nbsp;&nbsp;Dootika Vats</td>
+    <td>Indian Institute of Technology, Kanpur</td>
+  </tr>
+</table>
+
+---
+
+## j-ISBA Section
+
+<table style="width:100%; border-collapse: collapse;">
+  <tr style="background-color:#f2f2f2;">
+    <th style="width:20%">Role</th>
+    <th style="width:40%">Name</th>
+    <th style="width:40%">Affiliation</th>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Chair-Elect</b></td>
+    <td>&nbsp;&nbsp;María Fernanda Pintado</td>
+    <td>CUNEF Universidad</td>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Treasurer</b></td>
+    <td>&nbsp;&nbsp;Francesco Pozza</td>
+    <td>University College Dublin</td>
+  </tr>
+</table>
+
+---
+
+## Bayesian AI Section
+
+<table style="width:100%; border-collapse: collapse;">
+  <tr style="background-color:#f2f2f2;">
+    <th style="width:20%">Role</th>
+    <th style="width:40%">Name</th>
+    <th style="width:40%">Affiliation</th>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Chair-Elect</b></td>
+    <td>&nbsp;&nbsp;Mark van der Wilk</td>
+    <td>University of Oxford</td>
+  </tr>
+</table>
+
+---
+
+## Bayesian BioPharm Section
+
+<table style="width:100%; border-collapse: collapse;">
+  <tr style="background-color:#f2f2f2;">
+    <th style="width:20%">Role</th>
+    <th style="width:40%">Name</th>
+    <th style="width:40%">Affiliation</th>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Chair-Elect</b></td>
+    <td>&nbsp;&nbsp;Suprateek Kundu</td>
+    <td>UT MD Anderson Cancer Center</td>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Secretary</b></td>
+    <td>&nbsp;&nbsp;Weining Shen</td>
+    <td>UC Irvine</td>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Treasurer</b></td>
+    <td>&nbsp;&nbsp;Matteo Vestrucci</td>
+    <td>Berry Consultants</td>
+  </tr>
+</table>
+
+---
+
+## Bayesian Computation Section
+
+<table style="width:100%; border-collapse: collapse;">
+  <tr style="background-color:#f2f2f2;">
+    <th style="width:20%">Role</th>
+    <th style="width:40%">Name</th>
+    <th style="width:40%">Affiliation</th>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Secretary</b></td>
+    <td>&nbsp;&nbsp;Alice Corbella</td>
+    <td>Warwick University</td>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Treasurer</b></td>
+    <td>&nbsp;&nbsp;Marta Catalano</td>
+    <td>Luiss University</td>
+  </tr>
+</table>
+
+---
+
+## EnviBayes Section
+
+<table style="width:100%; border-collapse: collapse;">
+  <tr style="background-color:#f2f2f2;">
+    <th style="width:20%">Role</th>
+    <th style="width:40%">Name</th>
+    <th style="width:40%">Affiliation</th>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Chair-Elect</b></td>
+    <td>&nbsp;&nbsp;Geir-Arne Fuglstad</td>
+    <td>Norwegian University of Science and Technology</td>
+  </tr>
+</table>
+
+---
+
+## Industrial Statistics Section
+
+<table style="width:100%; border-collapse: collapse;">
+  <tr style="background-color:#f2f2f2;">
+    <th style="width:20%">Role</th>
+    <th style="width:40%">Name</th>
+    <th style="width:40%">Affiliation</th>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Chair-Elect</b></td>
+    <td>&nbsp;&nbsp;Tahir Ekin</td>
+    <td>Texas State University</td>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Program Chair</b></td>
+    <td>&nbsp;&nbsp;Simon Wilson</td>
+    <td>Trinity College Dublin</td>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Secretary</b></td>
+    <td>&nbsp;&nbsp;Lizanne Raubenheimer</td>
+    <td>Rhodes University</td>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Treasurer</b></td>
+    <td>&nbsp;&nbsp;Neill Smit</td>
+    <td>North-West University</td>
+  </tr>
+</table>
+
+---
+
+## BNP Section
+
+<table style="width:100%; border-collapse: collapse;">
+  <tr style="background-color:#f2f2f2;">
+    <th style="width:20%">Role</th>
+    <th style="width:40%">Name</th>
+    <th style="width:40%">Affiliation</th>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Chair-Elect</b></td>
+    <td>&nbsp;&nbsp;Ramses H. Mena</td>
+    <td>IIMAS-UNAM</td>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Secretary</b></td>
+    <td>&nbsp;&nbsp;Xenia Miscouridou</td>
+    <td>University of Cyprus</td>
+  </tr>
+</table>
+
+---
+
+## Bayesian Social Sciences Section
+
+<table style="width:100%; border-collapse: collapse;">
+  <tr style="background-color:#f2f2f2;">
+    <th style="width:20%">Role</th>
+    <th style="width:40%">Name</th>
+    <th style="width:40%">Affiliation</th>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Chair-Elect</b></td>
+    <td>&nbsp;&nbsp;Pierre Latouche</td>
+    <td>UCA</td>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Secretary</b></td>
+    <td>&nbsp;&nbsp;Francesca Panero</td>
+    <td>Sapienza University of Rome</td>
+  </tr>
+</table>
+
+---
+
+## EFaB Section
+
+<table style="width:100%; border-collapse: collapse;">
+  <tr style="background-color:#f2f2f2;">
+    <th style="width:20%">Role</th>
+    <th style="width:40%">Name</th>
+    <th style="width:40%">Affiliation</th>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Chair-Elect</b></td>
+    <td>&nbsp;&nbsp;Roberto Leon-Gonzalez</td>
+    <td>GRIPS</td>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Program Chair</b></td>
+    <td>&nbsp;&nbsp;Niko Hauzenberger</td>
+    <td>University of Strathclyde</td>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Secretary</b></td>
+    <td>&nbsp;&nbsp;Dan Zhu</td>
+    <td>Monash University</td>
+  </tr>
+</table>
+
+---
+
+## Objective Bayes Section
+
+<table style="width:100%; border-collapse: collapse;">
+  <tr style="background-color:#f2f2f2;">
+    <th style="width:20%">Role</th>
+    <th style="width:40%">Name</th>
+    <th style="width:40%">Affiliation</th>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Chair-Elect</b></td>
+    <td>&nbsp;&nbsp;Steve MacEachern</td>
+    <td>The Ohio State University</td>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Secretary</b></td>
+    <td>&nbsp;&nbsp;Clara Grazian</td>
+    <td>University of Sydney</td>
+  </tr>
+</table>
+
+---
+
+## East Asia Chapter
+
+<table style="width:100%; border-collapse: collapse;">
+  <tr style="background-color:#f2f2f2;">
+    <th style="width:20%">Role</th>
+    <th style="width:40%">Name</th>
+    <th style="width:40%">Affiliation</th>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Chair</b></td>
+    <td>&nbsp;&nbsp;Guanyu Hu</td>
+    <td>Michigan State University</td>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Program Chair</b></td>
+    <td>&nbsp;&nbsp;Gyuhyeong Goh</td>
+    <td>Kyungpook National University</td>
+  </tr>
+
+  <tr style="border-bottom:2px solid #000;">
+    <td><b>Secretary</b></td>
+    <td>&nbsp;&nbsp;Qiwei Li</td>
+    <td>The University of Texas at Dallas</td>
+  </tr>
+</table>
