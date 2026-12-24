@@ -27,6 +27,10 @@
 
 ---
 
+{{< include  contributions/_candidates.qmd >}}
+
+---
+
 {{< include  contributions/_boards.qmd >}}
 
 
