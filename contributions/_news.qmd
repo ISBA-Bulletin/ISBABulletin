@@ -1,6 +1,6 @@
 ::: {.section_bulletin}
 # NEWS FROM THE WORLD {#sec-news}
-[Déborah Sulem](deborah.sulem@usi.ch){style="color:white; text-align: center;"}
+[Déborah Sulem](mailto:deborah.sulem@usi.ch){style="color:white; text-align: center;"}
 :::
 
 
