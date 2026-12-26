@@ -22,7 +22,7 @@ Statistical Meetings. The conference will be held in August 8–12, 2027, at the
 
 In the category of **Applied Methodology**, the four finalists (in alphabetical order of their last name) are: **Anastasia Mantziou** for the thesis “Bayesian Modelling and Inference for
 Multiple Network Data” (supervisors: Paul Fearnhead, Simon Lunagomez, and Robin Mitra),
-**Giovanni Poli** for the thesis “ Borrowing Information in
+**Giovanni Poli** for the thesis “Borrowing Information in
 Biometrics Applications via Bayesian Nonparametrics” (supervisor: Francesco Claudio Stingo),
 **Jiafang Song** for the thesis “Variational inference for spatial and modular Bayesian analysis” (supervisor: Abhi Datta), 
 **Federica Stolf**  for the thesis “Bayesian methods for complex dependence structures with application in ecology” (supervisors: Antonio Canale and David Dunson). For the JSM conference in Chicago, Jiafang Song and Federica Stolf are invited to present their work at the Savage Award session.

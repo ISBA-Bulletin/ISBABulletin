@@ -56,10 +56,10 @@ Antonio Canale, Daniele Durante, Lucia Paci, Georgia Papadogeorgou
 #### Associate Editors  
 **Features**  
 *Anton Westveld* [<i class="bi bi-envelope bi-1x"></i>](mailto:anton.westveld@anu.edu.au)  
-**News of the World**  
-*Déborah Sulem* [<i class="bi bi-envelope bi-1x"></i>](mailto:deborah.sulem@bse.eu)  
+**News from the World**  
+*Déborah Sulem* [<i class="bi bi-envelope bi-1x"></i>](mailto:deborah.sulem@usi.ch)  
 **Teaching Bayes**  
-*Federica Zoe Ricci* [<i class="bi bi-envelope bi-1x"></i>](mailto:fzricci@uci.edu)  
+*Federica Zoe Ricci* [<i class="bi bi-envelope bi-1x"></i>](mailto:fricci1@swarthmore.edu)  
 
 ::::
 

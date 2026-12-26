@@ -86,13 +86,13 @@ Dootika Vats (Indian Institute of Technology Kanpur)
 
 - [15th Workshop on Bayesian Inference in Stochastic Processes](https://www.scss.tcd.ie/mimi.zhang/BISP2027/home.html), 31 May-2 June, 2027, Trinity College Dublin, Ireland. This meeting's aim is to discuss and explore directions of development of Bayesian Inference in Stochastic Processes and in the use of Stochastic Processes for Bayesian Inference. Theoretical and applied contributions are both welcome. Abstract submission deadline: 12 February 2027.
 
-- [9th Symposium on Games and Decisions in Reliability and Risk](https://www.scss.tcd.ie/mimi.zhang/GDRR2027/home.html), 3-4 June 2027, Trinity College Dublin, Ireland. This symposium aims to present recent advances in the application of game theory and decision theory to reliability and risk analysis, and brings together researchers from economics, engineering, finance, mathematics, medical sciences, probability, and statistics. Abstract submission deadline: 12 February 2027.
+- [9th Symposium on Games and Decisions in Reliability and Risk](https://www.scss.tcd.ie/mimi.zhang/GDRR2027/home.html), 3 - 4 June 2027, Trinity College Dublin, Ireland. This symposium aims to present recent advances in the application of game theory and decision theory to reliability and risk analysis, and brings together researchers from economics, engineering, finance, mathematics, medical sciences, probability, and statistics. Abstract submission deadline: 12 February 2027.
 
 - [EnviBayes-INLA Workshop](https://envibayesinla.github.io/workshop2027/), 22 - 24 June 2027, Glasgow, UK. This is the first joint meeting between the EnviBayes and INLA workshop series, bringing together researchers developing Bayesian methods for environmental, ecological, spatial and spatio-temporal statistics. Abstract submission deadline: 31 January 2027.
 
 - [Bayesian Nonparametric Conference (BNP15)](https://bnp15.github.io/), 28 June - 2 July 2027, Bergamo, Italy. This conference is a biennial international meeting bringing together leading experts and talented young researchers working on applications and theory of nonparametric Bayesian statistics. The call for contributed talks is open.
 
-- [Alpine BNP](https://alpine-bnp.github.io/), 3-5 July 2027, Ostello Antonio Curò, Orobie Alps, Province of Bergamo, Italy. Alpine BNP is a small scientific meeting devoted to Bayesian nonparametrics and related areas, held immediately after BNP15. Deadline for poster submissions: 31 January 2027.
+- [Alpine BNP](https://alpine-bnp.github.io/), 3 - 5 July 2027, Ostello Antonio Curò, Orobie Alps, Province of Bergamo, Italy. Alpine BNP is a small scientific meeting devoted to Bayesian nonparametrics and related areas, held immediately after BNP15. Deadline for poster submissions: 31 January 2027.
 
 - [The 36th European Meeting of Statisticians (EMS 2027)](https://www.ems27.uk), 23 - 27 August 2027, Coventry, UK.
 
